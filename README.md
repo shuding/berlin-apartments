@@ -42,6 +42,7 @@ Information of apartments in Berlin for digital nomads.
 - https://www.berlin.de/willkommenszentrum/en/housing/information-for-tenants
 - https://allaboutberlin.com/guides/find-a-flat-in-berlin
 - https://lyght-living.com
+- [Homelander](https://github.com/B1Z0N/homelander) – Free, open-source, user-friendly desktop app for automating apartment applications on ImmoScout24.
 
 ## Contributing
 
